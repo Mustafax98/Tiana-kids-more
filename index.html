@@ -539,7 +539,7 @@
         }
 
         /* ================= LAYOUT / NAV ================= */
-        const NAV = [['dashboard', 'لوحة التحكم', '📊'], ['pos', 'نقطة البيع', '🛍️'], ['products', 'المنتجات', '👗'], ['stock', 'المخزون', '📦'], ['invoices', 'الفواتير', '🧾'], ['customers', 'العملاء', '📇'], ['returns', 'المرتجعات والاستبدال', '↩️'], ['orders', 'الطلبات الأونلاين', '🚚'], ['reports', 'التقارير', '📈'], ['landing', 'اللاندنج بيدج', '🌸'], ['landingAdmin', 'تحكم اللاندنج', '🎨'], ['users', 'المستخدمون والصلاحيات', '👥'], ['settings', 'الإعدادات', '⚙️']];
+        const NAV = [['dashboard', 'لوحة التحكم', '📊'], ['pos', 'نقطة البيع', '🛍️'], ['products', 'المنتجات', '👗'], ['stock', 'المخزون', '📦'], ['invoices', 'الفواتير', '🧾'], ['customers', 'العملاء', '📇'], ['returns', 'المرتجعات والاستبدال', '↩️'],// ['orders', 'الطلبات الأونلاين', '🚚'], // ['reports', 'التقارير', '📈'], //['landing', 'اللاندنج بيدج', '🌸'], ['landingAdmin', 'تحكم اللاندنج', '🎨'], //['users', 'المستخدمون والصلاحيات', '👥'], ['settings', 'الإعدادات', '⚙️']];
 
         function renderSide() {
             $('#sidebar').innerHTML = `<div class="p-4 border-b border-sand/40 flex justify-center items-center min-h-[110px]">${logoHTML('h-20')}</div>
@@ -2466,7 +2466,7 @@ ACT.invRenum = () => {
             invoices: { t: 'الفواتير', r: pgInvoices },
             customers: { t: 'العملاء', r: pgCustomers },
             returns: { t: 'المرتجعات والاستبدال', r: pgReturns, after: () => { if (UI.retInv) { const id = UI.retInv; UI.retInv = ''; retLoad(id); } else if (RET) renderRet(); } },
-            orders: { t: 'الطلبات الأونلاين', r: pgOrders },
+            //orders: { t: 'الطلبات الأونلاين', r: pgOrders },//
             reports: { t: 'التقارير', r: pgReports, after: renderReport },
             //landing: { t: 'اللاندنج بيدج', r: pgLanding },//
             //landingAdmin: { t: 'لوحة تحكم اللاندنج', r: pgLandingAdmin },//
