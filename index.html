@@ -2467,9 +2467,9 @@ ACT.invRenum = () => {
             customers: { t: 'العملاء', r: pgCustomers },
             returns: { t: 'المرتجعات والاستبدال', r: pgReturns, after: () => { if (UI.retInv) { const id = UI.retInv; UI.retInv = ''; retLoad(id); } else if (RET) renderRet(); } },
             orders: { t: 'الطلبات الأونلاين', r: pgOrders },
-            reports: { t: 'التقارير', r: pgReports, after: renderReport },//
-            landing: { t: 'اللاندنج بيدج', r: pgLanding },
-            landingAdmin: { t: 'لوحة تحكم اللاندنج', r: pgLandingAdmin }//,
+            reports: { t: 'التقارير', r: pgReports, after: renderReport },
+            //landing: { t: 'اللاندنج بيدج', r: pgLanding },//
+            //landingAdmin: { t: 'لوحة تحكم اللاندنج', r: pgLandingAdmin },//
             users: { t: 'المستخدمون والصلاحيات', r: pgUsers },
             settings: { t: 'الإعدادات', r: pgSettings }
         };
